@@ -9,7 +9,7 @@
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
   [Jakarta Faces TCK 4.1](https://download.eclipse.org/faces/jakartaee11/staged/eftl/jakarta-faces-tck-4.1.0.zip), SHA-256: `9c9c587bf8bd66bee380650002e5522b0e318abb8ec8211b1f99ce2c8b38fc5c`
 - [x] Public URL of TCK Results Summary:<br/>
-  https://github.com/eclipse-ee4j/soteria/wiki/Jakarta-Security-4.0-TCK-Soteria-Results
+  https://github.com/eclipse-ee4j/mojarra/wiki/Jakarta-Faces-4.1-TCK-Mojarra-Results
 - [x] Any Additional Specification Certification Requirements:<br/>
   None
 - [x] Java runtime used to run the implementation:<br/>
