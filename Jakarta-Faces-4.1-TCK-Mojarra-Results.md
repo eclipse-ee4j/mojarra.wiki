@@ -13,8 +13,8 @@
 - [x] Any Additional Specification Certification Requirements:<br/>
   None
 - [x] Java runtime used to run the implementation:<br/>
-  * 
-  * openjdk version "17.0.2" 2022-01-18
+  * openjdk version "21.0.2" 2024-01-16 LTS OpenJDK Runtime Environment Temurin-21.0.2+13 (build 21.0.2+13-LTS) OpenJDK 64-Bit Server VM Temurin-21.0.2+13 (build 21.0.2+13-LTS, mixed mode)
+  * openjdk version "17.0.2" 2022-01-18 OpenJDK Runtime Environment (build 17.0.2+8-86) OpenJDK 64-Bit Server VM (build 17.0.2+8-86, mixed mode, sharing)
 - [x] Summary of the information for the certification environment, operating system, cloud, ...:<br/>
   Darwin 23.3.0 (macOS)
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
