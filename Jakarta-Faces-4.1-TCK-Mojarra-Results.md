@@ -25,7 +25,101 @@
 ### JDK 21
 
 ```
+SHA TCK = 9c9c587bf8bd66bee380650002e5522b0e318abb8ec8211b1f99ce2c8b38fc5c
 
+SHA MOJARRA = 4c4b92d3e66c835339c5f5bb9ca826fa0dba86e03b8ca4aa5cb1f34d4f9472f5
+
+JAVA VERSION = openjdk version "21.0.2" 2024-01-16 LTS
+OpenJDK Runtime Environment Temurin-21.0.2+13 (build 21.0.2+13-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.2+13 (build 21.0.2+13-LTS, mixed mode)
+
+OS = Darwin 23.3.0 Darwin Kernel Version 23.3.0: Wed Dec 20 21:30:44 PST 2023; root:xnu-10002.81.5~7/RELEASE_ARM64_T6000 arm64
+
+COMMAND = mvn clean && mvn clean install -Dglassfish.version=8.0.0-M6 -Dfaces.version=4.1.0 -Dmojarra.noupdate=true
+
+
+[INFO] Reactor Summary for Jakarta Faces 4.1.0 TCK 4.1.0:
+[INFO] 
+[INFO] Jakarta Faces 4.1.0 TCK ............................ SUCCESS [  9.184 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Util .............. SUCCESS [  2.080 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 ......... SUCCESS [  1.091 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - Ajax .. SUCCESS [02:50 min]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - CDI Bean Validator SUCCESS [  9.122 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - CDI Init/Destroy Events SUCCESS [  9.736 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - CDI Method Validation SUCCESS [  8.806 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - CDI Multi-Tenant Sets TCCL SUCCESS [  1.241 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - CDI without a beans.xml SUCCESS [ 10.417 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - childCountTest SUCCESS [ 12.107 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - compositeComponent SUCCESS [  8.785 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - Expression Language Lambda SUCCESS [ 10.333 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - Facelets Template SUCCESS [ 12.135 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - Multi Field Validation SUCCESS [  8.892 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - Protected View SUCCESS [  9.880 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - ViewScope SUCCESS [ 13.400 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - ViewAction CDI ViewScoped SUCCESS [  8.815 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - View Expired SUCCESS [  1.305 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - viewParameter with null value for Ajax SUCCESS [ 10.024 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 ......... SUCCESS [  0.919 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - Ajax .. SUCCESS [ 17.886 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - CDI ... SUCCESS [ 22.966 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - commandScript SUCCESS [ 15.588 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - Converter SUCCESS [  9.900 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - disableFaceletToXhtmlMapping SUCCESS [  8.902 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - EL .... SUCCESS [ 13.439 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - Exact mapping SUCCESS [ 11.009 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - FaceletCacheFactory SUCCESS [  8.865 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - Facelets SUCCESS [ 13.246 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - facesConverter SUCCESS [  8.846 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - facesDataModel SUCCESS [  8.804 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - Flash . SUCCESS [  8.809 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - getViews SUCCESS [ 13.480 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - importConstants SUCCESS [ 13.676 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - localizedComposite SUCCESS [ 10.852 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - namespacedView SUCCESS [ 11.849 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - passthrough SUCCESS [  8.881 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - searchExpression SUCCESS [ 13.732 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - System Event SUCCESS [  8.806 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - uidecorate SUCCESS [  8.732 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - UIInput SUCCESS [ 14.237 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - UIInput Required True Always Validate SUCCESS [  8.823 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - validateWholeBean SUCCESS [  8.805 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - websocket SUCCESS [  9.777 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - xhtmlMappingToFaceletByDefault SUCCESS [ 12.075 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.3 - xhtmlNamespaces SUCCESS [  1.983 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 ......... SUCCESS [  0.936 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - f:ajax  SUCCESS [ 22.053 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - beanValidation SUCCESS [ 14.131 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - CDI ... SUCCESS [ 56.077 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - doctype SUCCESS [ 14.047 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - Extensionless Mapping SUCCESS [ 13.927 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - h:inputFile SUCCESS [ 35.820 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - h:inputText SUCCESS [ 13.460 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - Java Page SUCCESS [ 13.787 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - Java Page with Metadata SUCCESS [ 13.871 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - namespaces SUCCESS [ 14.034 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - resources SUCCESS [ 14.354 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - f:selectItemGroup SUCCESS [ 14.020 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - f:selectItemGroups SUCCESS [ 14.024 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.0 - h:selectManyCheckbox SUCCESS [ 14.041 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.1 ......... SUCCESS [  0.893 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.1 - facesMessage SUCCESS [  1.969 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.1 - headAndBodyRenderer SUCCESS [ 20.096 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.1 - uiRepeat SUCCESS [ 15.333 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 4.1 - uuidConverter SUCCESS [ 15.675 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Old TCK Selenium .. SUCCESS [  0.879 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Old TCK Port - Ajax SUCCESS [ 23.591 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Old TCK Port - commandLink SUCCESS [ 15.505 s]
+[INFO] Jakarta Faces TCK 4.1.0 - Test - Faces 2.2 - protectedViews SUCCESS [ 31.439 s]
+[INFO] Old Jakarta Faces TCK - build ...................... SUCCESS [02:09 min]
+[INFO] Old Jakarta Faces TCK - main ....................... SUCCESS [  0.627 s]
+[INFO] Old Jakarta Faces TCK - run ........................ SUCCESS [  02:29 h]
+[INFO] Faces TCK Signature Test ........................... SUCCESS [ 10.306 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:48 h
+[INFO] Finished at: 2024-05-18T14:48:58+02:00
+[INFO] ------------------------------------------------------------------------
 ```
 
 ### JDK 17
